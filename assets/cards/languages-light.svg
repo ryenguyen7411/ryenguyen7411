@@ -13,13 +13,13 @@
   <text x="36" y="35" class="title">Top languages</text>
   <clipPath id="bar"><rect x="24" y="56" width="372" height="8" rx="4"/></clipPath>
   <rect x="24" y="56" width="372" height="8" rx="4" fill="#eaeef2"/>
-  <g clip-path="url(#bar)"><g transform="translate(0 56)"><rect x="24.00" y="0" width="215.39" height="8" fill="#f1e05a"/><rect x="239.39" y="0" width="38.46" height="8" fill="#3178c6"/><rect x="277.85" y="0" width="35.73" height="8" fill="#555555"/><rect x="313.58" y="0" width="30.12" height="8" fill="#7355dd"/><rect x="343.70" y="0" width="15.90" height="8" fill="#f34b7d"/><rect x="359.61" y="0" width="9.86" height="8" fill="#b07219"/><rect x="369.47" y="0" width="26.53" height="8" fill="#8b949e"/></g></g>
+  <g clip-path="url(#bar)"><g transform="translate(0 56)"><rect x="24.00" y="0" width="215.90" height="8" fill="#f1e05a"/><rect x="239.90" y="0" width="38.55" height="8" fill="#3178c6"/><rect x="278.45" y="0" width="35.82" height="8" fill="#555555"/><rect x="314.27" y="0" width="30.19" height="8" fill="#7355dd"/><rect x="344.46" y="0" width="15.94" height="8" fill="#f34b7d"/><rect x="360.40" y="0" width="9.88" height="8" fill="#b07219"/><rect x="370.28" y="0" width="25.72" height="8" fill="#8b949e"/></g></g>
   <circle cx="29" cy="88" r="5" fill="#f1e05a"/>
   <text x="40" y="92" class="lang">JavaScript</text>
-  <text x="196" y="92" class="pct" text-anchor="end">57.9%</text>
+  <text x="196" y="92" class="pct" text-anchor="end">58.0%</text>
   <circle cx="225" cy="88" r="5" fill="#3178c6"/>
   <text x="236" y="92" class="lang">TypeScript</text>
-  <text x="392" y="92" class="pct" text-anchor="end">10.3%</text>
+  <text x="392" y="92" class="pct" text-anchor="end">10.4%</text>
   <circle cx="29" cy="112" r="5" fill="#555555"/>
   <text x="40" y="116" class="lang">C</text>
   <text x="196" y="116" class="pct" text-anchor="end">9.6%</text>
@@ -34,6 +34,6 @@
   <text x="392" y="140" class="pct" text-anchor="end">2.7%</text>
   <circle cx="29" cy="160" r="5" fill="#8b949e"/>
   <text x="40" y="164" class="lang">Other</text>
-  <text x="196" y="164" class="pct" text-anchor="end">7.1%</text>
-  <text x="24" y="196" class="foot">Weighted by code size and repo count · updated 2026-12-11</text>
+  <text x="196" y="164" class="pct" text-anchor="end">6.9%</text>
+  <text x="24" y="196" class="foot">Weighted by code size and repo count · updated 2026-12-12</text>
 </svg>
